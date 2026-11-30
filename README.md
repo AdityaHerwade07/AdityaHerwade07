@@ -39,6 +39,14 @@ I enjoy exploring data, solving problems, and transforming raw information into 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdityaHerwade07&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaHerwade07&layout=compact&theme=tokyonight&hide_border=true)
+
+
+
 ## 🎓 Professional Training
 
 **QSpiders – Internship Placement Integrated Boot Camp Program**
