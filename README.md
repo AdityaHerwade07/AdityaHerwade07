@@ -1,16 +1,87 @@
-## Hi there 👋
+# Hi, I'm Aditya Sachin Herwade 👋
 
-<!--
-**AdityaHerwade07/AdityaHerwade07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Scientist | Python | SQL | Power BI
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student passionate about Data Science, Data Analytics, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring data, solving problems, and transforming raw information into meaningful insights.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing B.E. in Computer Engineering (2023–2027).
+- 📊 Completed Python, SQL, and Power BI training at QSpiders.
+- 💡 Interested in Data Science, Data Analytics, and Machine Learning.
+- 🌱 Continuously improving my analytical and technical skills.
+- 🚀 Working towards becoming a Data Scientist / ML Engineer.
+
+
+## 🛠️ Technical Skills
+
+**Programming Language**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Database & Query Language**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Data Visualization**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+
+## 🎓 Professional Training
+
+**QSpiders – Internship Placement Integrated Boot Camp Program**
+
+- Python Programming
+- SQL
+- Power BI
+
+## 💼 Internship Experience
+
+**React.js Developer Intern – Anvistar ITS Pvt. Ltd.**
+
+- Worked on frontend development.
+- Developed reusable UI components.
+- Gained experience in debugging and application development.
+
+## 📌 Projects
+
+**CloudTune – Cloud-Based Music Streaming Platform**
+- Developed using MERN Stack and AWS.
+- Implemented music streaming and cloud storage functionality.
+
+**FoodieExpress – Online Food Ordering Website**
+- Developed using MERN Stack.
+- Implemented food browsing, cart management, and order processing.
+
+**Online Parking Booking System**
+- Developed using HTML, CSS, PHP and MySQL.
+- Implemented parking reservation and database management.
+
+## 🌱 Currently Learning
+
+- Data Analysis with Python
+- Exploratory Data Analysis
+- Statistics for Data Science
+- Machine Learning
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-herwade-8abb39322)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaHerwade07)
+
+---
+
+⭐ Thanks for visiting my profile!
