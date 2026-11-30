@@ -63,19 +63,24 @@ I enjoy exploring data, solving problems, and transforming raw information into 
 - Developed reusable UI components.
 - Gained experience in debugging and application development.
 
-## 📌 Projects
 
-**CloudTune – Cloud-Based Music Streaming Platform**
-- Developed using MERN Stack and AWS.
-- Implemented music streaming and cloud storage functionality.
+## 🚀 Featured Projects
 
-**FoodieExpress – Online Food Ordering Website**
-- Developed using MERN Stack.
+### 🎵 CloudTune – Cloud-Based Music Streaming Platform
+- Built using MERN Stack and AWS.
+- Developed music streaming and cloud storage functionality.
+- **Technologies:** MongoDB, Express.js, React.js, Node.js, AWS.
+
+### 🍔 FoodieExpress – Online Food Ordering Website
+- Developed an online food ordering application using MERN Stack.
 - Implemented food browsing, cart management, and order processing.
+- **Technologies:** MongoDB, Express.js, React.js, Node.js.
 
-**Online Parking Booking System**
-- Developed using HTML, CSS, PHP and MySQL.
-- Implemented parking reservation and database management.
+### 🅿️ Online Parking Booking System
+- Developed a web-based parking reservation system.
+- Implemented parking booking and database management.
+- **Technologies:** HTML, CSS, JavaScript, PHP, MySQL.
+
 
 ## 🌱 Currently Learning
 
